@@ -15,7 +15,7 @@ Before you begin, ensure you have the following installed on your system:
 To get started, clone the PolyMPR GitHub repository to your local machine:
 
 ```bash
-git clone https://github.com/PolyMPR/PolyMPR.git
+git clone https://github.com/fedyna-k/PolyMPR.git
 ```
 
 Once the repository is cloned, navigate to the project directory:
