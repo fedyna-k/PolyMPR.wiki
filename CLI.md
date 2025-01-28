@@ -15,7 +15,7 @@ deno task compile
 Verify the installation by running:
 
 ```bash
-pmpr --version
+pmpr help
 ```
 
 ## CLI Commands Overview 🖥️
