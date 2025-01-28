@@ -76,4 +76,4 @@ Now that you've successfully installed PolyMPR, you're ready to start exploring 
 - **[FAQs](./faqs)**: Find answers to common questions about PolyMPR. ❓
 - **[Release Notes](./releases)**: Stay up-to-date with the latest features and improvements. 📰
 
-Thank you for installing PolyMPR! If you have any questions or need further assistance, feel free to reach out to the community or consult the [FAQs](/faqs). Happy coding! 💻✨
+Thank you for installing PolyMPR! If you have any questions or need further assistance, feel free to reach out to the community or consult the [FAQs](./faqs). Happy coding! 💻✨
