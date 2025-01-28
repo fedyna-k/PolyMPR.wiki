@@ -70,8 +70,10 @@ If you encounter any issues during installation, here are some common troublesho
 
 Now that you've successfully installed PolyMPR, you're ready to start exploring its features! Check out the following resources to continue your journey:
 
-- **[Module Overview](/modules)**: Learn about the available modules and their functionalities. 🧩
-- **[Configuration Guide](/configuration)**: Customize PolyMPR to fit your organization's needs. ⚙️
-- **[API Documentation](/api)**: Dive into the technical details of PolyMPR's APIs. 📄
+- **[Modules](./modules)**: Learn about the core and optional modules available in PolyMPR. 🧩
+- **[Tutorials](./tutorials)**: Step-by-step guides to help you get the most out of PolyMPR. 🎓
+- **[CLI Documentation](./cli)**: Dive into the technical details of PolyMPR's CLI. 📄
+- **[FAQs](./faqs)**: Find answers to common questions about PolyMPR. ❓
+- **[Release Notes](./releases)**: Stay up-to-date with the latest features and improvements. 📰
 
 Thank you for installing PolyMPR! If you have any questions or need further assistance, feel free to reach out to the community or consult the [FAQs](/faqs). Happy coding! 💻✨
