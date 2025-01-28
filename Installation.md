@@ -70,7 +70,7 @@ If you encounter any issues during installation, here are some common troublesho
 
 Now that you've successfully installed PolyMPR, you're ready to start exploring its features! Check out the following resources to continue your journey:
 
-- **[Modules](./modules)**: Learn about the core and optional modules available in PolyMPR. 🧩
+- **[Modules](./modules)**: Learn how to create modules in PolyMPR. 🧩
 - **[Tutorials](./tutorials)**: Step-by-step guides to help you get the most out of PolyMPR. 🎓
 - **[CLI Documentation](./cli)**: Dive into the technical details of PolyMPR's CLI. 📄
 - **[FAQs](./faqs)**: Find answers to common questions about PolyMPR. ❓
