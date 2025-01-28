@@ -1,4 +1,4 @@
-# Welcome to the PolyMPR Wiki
+# ✨ Welcome to the PolyMPR Wiki ✨
 
 ✨ **PolyMPR** ✨ (Poly Management Platform for Resources) is a modern, module-based framework built on **Deno** and **Fresh**, designed to streamline the transition of the **INFO department** to cloud-based solutions for **Human Resources (HR)** management. This wiki serves as the central hub for documentation, guides, and resources to help you understand, implement, and extend PolyMPR.
 
