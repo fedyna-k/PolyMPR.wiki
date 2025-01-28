@@ -35,6 +35,6 @@ By leveraging Deno's secure runtime and Fresh's edge-ready web framework, PolyMP
 
 PolyMPR is more than just a framework, it's a community. Whether you're looking to contribute code, report issues, or share ideas, we welcome your participation.
 
-- **[GitHub Repository](https://github.com/PolyMPR)**: Access the source code and contribute to the project. 💻
-- **[Discussions](https://github.com/PolyMPR/discussions)**: Engage with other users and developers. 💬
-- **[Issue Tracker](https://github.com/PolyMPR/issues)**: Report bugs or request new features. 🐛
+- **[GitHub Repository](https://github.com/fedyna-k/PolyMPR)**: Access the source code and contribute to the project. 💻
+- **[Discussions](https://github.com/fedyna-k/PolyMPR/discussions)**: Engage with other users and developers. 💬
+- **[Issue Tracker](https://github.com/fedyna-k/PolyMPR/issues)**: Report bugs or request new features. 🐛

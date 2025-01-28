@@ -25,7 +25,7 @@ Yes! PolyMPR is **open-source** and released under the **MIT License**. You can 
 To install PolyMPR, clone the GitHub repository and follow the [installation guide](./installation). You’ll need **Deno** and optionally **Docker** for containerized deployments.
 
 ```bash
-git clone https://github.com/PolyMPR/PolyMPR.git
+git clone https://github.com/fedyna-k/PolyMPR.git
 cd PolyMPR
 deno task start
 ```
@@ -73,8 +73,8 @@ Make sure the application is running and there are no errors in the terminal. If
 
 ### 15. **Where can I get help if I’m stuck?**
 You can:
-- Join the [GitHub Discussions](https://github.com/PolyMPR/discussions) to ask questions and share ideas.
-- Report issues on the [Issue Tracker](https://github.com/PolyMPR/issues).
+- Join the [GitHub Discussions](https://github.com/fedyna-k/PolyMPR/discussions) to ask questions and share ideas.
+- Report issues on the [Issue Tracker](https://github.com/fedyna-k/PolyMPR/issues).
 - Consult the [documentation](https://github.com/fedyna-k/PolyMPR/wiki) for detailed guides and tutorials.
 
 ### 16. **How can I contribute to PolyMPR?**
