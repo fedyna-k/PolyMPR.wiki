@@ -1,17 +1,19 @@
 # ✨ Welcome to the PolyMPR Wiki ✨
 
-✨ **PolyMPR** ✨ (Poly Management Platform for Resources) is a modern, module-based framework built on **Deno** and **Fresh**, designed to streamline the transition of the **INFO department** to cloud-based solutions for **Human Resources (HR)** management. This wiki serves as the central hub for documentation, guides, and resources to help you understand, implement, and extend PolyMPR.
+✨ **PolyMPR** ✨ (Poly Management Platform for Resources) is a modern, module-based framework built on **Deno** and **Fresh**, designed to streamline the transition of the **INFO department** to cloud-based solutions for **Human Resources (HR)** management. This wiki serves as the central hub for documentation, guides, and resources to help you understand and extend PolyMPR.
 
-## What is PolyMPR?
+## What is PolyMPR? 🤔
 
-PolyMPR is a lightweight, scalable, and maintainable framework that simplifies the process of migrating HR systems to the cloud. By leveraging Deno's secure runtime and Fresh's edge-ready web framework, PolyMPR provides a robust foundation for building and managing HR applications. Its modular architecture ensures that adding new features or maintaining existing ones is seamless and efficient.
+PolyMPR is a lightweight, scalable, and maintainable framework that simplifies the process of migrating HR systems to the cloud. ☁️
 
-### Key Features:
-- **Modular Design**: Easily add, remove, or update features without disrupting the entire system.
-- **Cloud-Native**: Built for the cloud, enabling seamless integration with modern cloud services.
-- **Deno-Powered**: Utilizes Deno's secure runtime for TypeScript and JavaScript.
-- **Fresh Framework**: Delivers fast, edge-ready web applications with minimal overhead.
-- **HR-Focused**: Tailored to meet the unique needs of HR departments transitioning to the cloud.
+By leveraging Deno's secure runtime and Fresh's edge-ready web framework, PolyMPR provides a robust foundation for building and managing HR applications. Its modular architecture ensures that adding new features or maintaining existing ones is seamless and efficient. 🛠️
+
+### Key Features: 🔑
+- **Modular Design**: Easily add, remove, or update features without disrupting the entire system. 🧩
+- **Cloud-Native**: Built for the cloud, enabling seamless integration with cloud services (amU DataCenter). ☁️
+- **Deno-Powered**: Utilizes Deno's secure runtime for TypeScript. 🦕
+- **Fresh Framework**: Delivers fast, edge-ready web applications with minimal overhead. ⚡
+- **HR-Focused**: Tailored to meet the unique needs of INFO's HR. 👩‍💼👨‍💼
 
 ## Getting Started
 
