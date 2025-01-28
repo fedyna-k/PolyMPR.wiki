@@ -1,6 +1,6 @@
 # Release Notes 📰
 
-*PolyMPR uses [SemVer](https://semver.org/lang/fr/) for versionning.*
+_PolyMPR uses [SemVer](https://semver.org/lang/fr/) for versionning._
 
 ## 0.0.1-alpha
 

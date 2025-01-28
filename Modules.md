@@ -1,16 +1,23 @@
 # PolyMPR Modules 🧩
 
-PolyMPR is designed with a **modulith architecture** to ensure flexibility, scalability, and ease of maintenance. Each module is a self-contained unit that can be added, removed, or updated independently. 📦
+PolyMPR is designed with a **modulith architecture** to ensure flexibility,
+scalability, and ease of maintenance. Each module is a self-contained unit that
+can be added, removed, or updated independently. 📦
 
 ## Create Modules 🏗️
 
-Creating modules in PolyMPR is straightforward, thanks to its well-defined structure and conventions. Below, you'll find everything you need to know to build and integrate your own modules into the platform.
+Creating modules in PolyMPR is straightforward, thanks to its well-defined
+structure and conventions. Below, you'll find everything you need to know to
+build and integrate your own modules into the platform.
 
 ### Module Structure 🧱
 
-Each module must be placed inside the `routes/(apps)/` folder and follow the structure outlined below. This ensures consistency and makes it easier to maintain and extend the platform.
+Each module must be placed inside the `routes/(apps)/` folder and follow the
+structure outlined below. This ensures consistency and makes it easier to
+maintain and extend the platform.
 
 #### Folder Structure:
+
 ```
 .
 ├── api/                     # API endpoints for the module
@@ -35,7 +42,8 @@ Here’s a breakdown of each folder and its purpose:
 
 2. **`(_components)/`**:
    - Houses shared React components used within the module.
-   - These components are reusable and can be imported into other parts of the module.
+   - These components are reusable and can be imported into other parts of the
+     module.
    - Example: A `UserCard.tsx` component for displaying user information.
 
 3. **`(_islands)/`**:
@@ -64,9 +72,11 @@ Here’s a breakdown of each folder and its purpose:
 ### Creating a New Module 🛠️
 
 To create a new module, you can use the [CLI](./cli):
+
 ```bash
 pmpr module create <module-name-kebab-case>
 ```
+
 It will create all the required files for a module.
 
 ### Example: User Management Module 👤
@@ -91,11 +101,18 @@ users/
 
 ## Next Steps 🚀
 
-Now that you know how to create modules, you can start building and customizing PolyMPR to meet your organization's needs. Check out the following resources to continue your journey:
+Now that you know how to create modules, you can start building and customizing
+PolyMPR to meet your organization's needs. Check out the following resources to
+continue your journey:
 
-- **[Tutorials](./tutorials)**: Step-by-step guides to help you get the most out of PolyMPR. 🎓
-- **[CLI Documentation](./cli)**: Dive into the technical details of PolyMPR's CLI. 📄
+- **[Tutorials](./tutorials)**: Step-by-step guides to help you get the most out
+  of PolyMPR. 🎓
+- **[CLI Documentation](./cli)**: Dive into the technical details of PolyMPR's
+  CLI. 📄
 - **[FAQs](./faqs)**: Find answers to common questions about PolyMPR. ❓
-- **[Release Notes](./releases)**: Stay up-to-date with the latest features and improvements. 📰
+- **[Release Notes](./releases)**: Stay up-to-date with the latest features and
+  improvements. 📰
 
-Thank you for installing PolyMPR! If you have any questions or need further assistance, feel free to reach out to the community or consult the [FAQs](./faqs). Happy coding! 💻✨
+Thank you for installing PolyMPR! If you have any questions or need further
+assistance, feel free to reach out to the community or consult the
+[FAQs](./faqs). Happy coding! 💻✨
