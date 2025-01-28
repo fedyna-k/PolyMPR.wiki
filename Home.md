@@ -15,38 +15,30 @@ By leveraging Deno's secure runtime and Fresh's edge-ready web framework, PolyMP
 - **Fresh Framework**: Delivers fast, edge-ready web applications with minimal overhead. ⚡
 - **HR-Focused**: Tailored to meet the unique needs of INFO's HR. 👩‍💼👨‍💼
 
-## Getting Started
+## Why PolyMPR? ❓
 
-Whether you're a developer, system administrator, or HR professional, this wiki will guide you through every step of using PolyMPR.
+- **Ease of Maintenance**: The modular approach ensures that updates and bug fixes are isolated, reducing downtime and complexity. 🛠️
+- **Scalability**: Designed to grow with your organization, PolyMPR can handle increasing workloads with ease. 📈
+- **Security**: Built on Deno, PolyMPR benefits from its secure-by-default runtime, reducing vulnerabilities. 🔒
+- **Students-Driven**: PolyMPR is open-source and encourages collaboration to continuously improve the platform. 🌍
 
-1. **[Installation Guide](/installation)**: Learn how to set up PolyMPR on your local machine or cloud environment.
-2. **[Module Overview](/modules)**: Explore the available modules and their functionalities.
-3. **[Configuration](/configuration)**: Customize PolyMPR to fit your organization's needs.
-4. **[API Documentation](/api)**: Dive into the technical details of PolyMPR's APIs.
-5. **[Contributing](/contributing)**: Find out how you can contribute to the development of PolyMPR.
+## Explore the Wiki 📚
 
-## Why PolyMPR?
+- **[Installation Guide](./installation)**: Learn how to set up PolyMPR on your local machine to start development. 🖥️
+- **[Modules](./modules)**: Learn about the core and optional modules available in PolyMPR. 🧩
+- **[Tutorials](./tutorials)**: Step-by-step guides to help you get the most out of PolyMPR. 🎓
+- **[CLI Documentation](./cli)**: Dive into the technical details of PolyMPR's CLI. 📄
+- **[FAQs](./faqs)**: Find answers to common questions about PolyMPR. ❓
+- **[Release Notes](./releases)**: Stay up-to-date with the latest features and improvements. 📰
 
-- **Ease of Maintenance**: The modular approach ensures that updates and bug fixes are isolated, reducing downtime and complexity.
-- **Scalability**: Designed to grow with your organization, PolyMPR can handle increasing workloads with ease.
-- **Security**: Built on Deno, PolyMPR benefits from its secure-by-default runtime, reducing vulnerabilities.
-- **Community-Driven**: PolyMPR is open-source and encourages collaboration to continuously improve the platform.
+## Join the Community 🤝
 
-## Explore the Wiki
+PolyMPR is more than just a framework, it's a community. Whether you're looking to contribute code, report issues, or share ideas, we welcome your participation.
 
-- **[Modules](/modules)**: Learn about the core and optional modules available in PolyMPR.
-- **[Tutorials](/tutorials)**: Step-by-step guides to help you get the most out of PolyMPR.
-- **[FAQs](/faqs)**: Find answers to common questions about PolyMPR.
-- **[Release Notes](/releases)**: Stay up-to-date with the latest features and improvements.
-
-## Join the Community
-
-PolyMPR is more than just a framework—it's a community. Whether you're looking to contribute code, report issues, or share ideas, we welcome your participation.
-
-- **[GitHub Repository](https://github.com/PolyMPR)**: Access the source code and contribute to the project.
-- **[Discussions](https://github.com/PolyMPR/discussions)**: Engage with other users and developers.
-- **[Issue Tracker](https://github.com/PolyMPR/issues)**: Report bugs or request new features.
+- **[GitHub Repository](https://github.com/PolyMPR)**: Access the source code and contribute to the project. 💻
+- **[Discussions](https://github.com/PolyMPR/discussions)**: Engage with other users and developers. 💬
+- **[Issue Tracker](https://github.com/PolyMPR/issues)**: Report bugs or request new features. 🐛
 
 ---
 
-PolyMPR is open-source and released under the **MIT License**.
+PolyMPR is open-source and released under the **MIT License** 📜
