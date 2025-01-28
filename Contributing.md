@@ -34,7 +34,7 @@ Before you start contributing, you'll need to set up your development environmen
 4. **Set Up Docker (Optional)**:
    - If you plan to use Docker, ensure it’s installed and running. Use the provided `docker-compose.yml` file to build and run the application:
      ```bash
-     docker-compose up --build
+     docker compose up --build
      ```
 
 ### 2. **Find an Issue or Suggest a New Feature**
